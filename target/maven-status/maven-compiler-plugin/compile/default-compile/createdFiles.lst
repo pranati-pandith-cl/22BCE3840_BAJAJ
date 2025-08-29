@@ -1,0 +1,5 @@
+com\bajajfinserv\webhook\dto\WebhookResponse.class
+com\bajajfinserv\webhook\WebhookAppApplication.class
+com\bajajfinserv\webhook\dto\WebhookRequest.class
+com\bajajfinserv\webhook\WebhookService.class
+com\bajajfinserv\webhook\dto\SolutionRequest.class
